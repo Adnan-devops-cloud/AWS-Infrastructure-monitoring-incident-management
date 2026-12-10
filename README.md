@@ -72,11 +72,3 @@ End-to-end observability, alerting, and incident response pipeline built on AWS 
 
 ---
 
-## Cleanup Instructions (Avoid Ongoing Charges)
-1. **Terminate EC2 Instance:** Go to **EC2 → Instances → Instance state → Terminate instance**.
-2. **Delete CloudWatch Alarms:** Go to **CloudWatch → Alarms → All alarms**, select all 5 alarms, and click **Actions → Delete**.
-3. **Delete CloudWatch Dashboard:** Go to **CloudWatch → Dashboards**, select `Junior-Cloud-Engineer-Monitoring`, and click **Delete**.
-4. **Delete CloudWatch Log Groups:** Go to **CloudWatch → Logs → Log groups**, delete `/ec2/nginx/access` and `/ec2/nginx/error`.
-5. **Delete SNS Topic & Subscription:** Go to **Amazon SNS → Topics**, delete your monitoring topic and confirm subscription removal.
-6. **Delete IAM Role (Optional):** Go to **IAM → Roles** and delete your custom EC2 CloudWatch role.
-7.
